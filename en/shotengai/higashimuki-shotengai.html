@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Higashimuki Shotengai: shops, map and how to get there | Nara | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="Higashimuki Shotengai in Nara: its history and the nearest station (Kintetsu Nara, 1 min on foot). A covered street running south from Kintetsu Nara Station to Sanjo-dor…" />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/higashimuki-shotengai" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashimuki-shotengai" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashimuki-shotengai" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashimuki-shotengai" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/higashimuki-shotengai" />
+  <meta property="og:title"       content="Higashimuki Shotengai: shops, map and how to get there | Nara | Shotengaido" />
+  <meta property="og:description" content="Higashimuki Shotengai in Nara: its history and the nearest station (Kintetsu Nara, 1 min on foot). A covered street running south from Kintetsu Nara Station to Sanjo-dor…" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Higashimuki Shotengai: shops, map and how to get there | Nara | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/higashimuki-shotengai" />
+  <meta name="twitter:title"       content="Higashimuki Shotengai: shops, map and how to get there | Nara | Shotengaido" />
+  <meta name="twitter:description" content="Higashimuki Shotengai in Nara: its history and the nearest station (Kintetsu Nara, 1 min on foot). A covered street running south from Kintetsu Nara Station to Sanjo-dor…" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/en/shotengai/higashimuki-shotengai#street","name":"Higashimuki Shotengai","alternateName":["東向商店街","奈良市東向商店街","ひがしむき商店街"],"description":"The street follows an avenue of the outer capital of Heijo-kyo. Its east side belonged to Kofukuji Temple, so houses stood only on the west side, all facing east, which is said to be where the name Higashimuki (\"facing east\") comes from. When the Osaka Electric Tramway (today's Kintetsu Nara Line) opened in 1914, it became the station-front street and, before the war, Nara's busiest district. The present arcade was rebuilt in 1984.","url":"https://shotengaido.jp/en/shotengai/higashimuki-shotengai","image":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1793213647543-qi80aiczglk.jpg","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"Nara","addressLocality":"Nara"},"geo":{"@type":"GeoCoordinates","latitude":34.683205,"longitude":135.82873},"hasMap":"https://map.shotengaido.jp/?street=higashimuki-shotengai","isAccessibleForFree":true,"publicAccess":true,"sameAs":"https://higashimuki.jp/index.html"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Nara","item":"https://shotengaido.jp/en/shotengai/nara"},{"@type":"ListItem","position":4,"name":"Higashimuki Shotengai","item":"https://shotengaido.jp/en/shotengai/higashimuki-shotengai"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><link rel="preload" as="image" href="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1793213647543-qi80aiczglk.jpg"/><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai/nara" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Nara</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Higashimuki Shotengai</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Nara</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Higashimuki Shotengai</h1><p lang="ja" class="mt-3 text-base font-bold text-slate-500 md:text-lg">東向商店街</p><p class="mt-2 text-[14px] text-slate-500">Also known as<!-- -->: <!-- -->奈良市東向商店街, ひがしむき商店街</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">A covered street running south from Kintetsu Nara Station to Sanjo-dori, lined with long-established shops and souvenir stores and busy with visitors.</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=higashimuki-shotengai" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>See it on the map</a><a href="https://higashimuki.jp/index.html" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">open_in_new</span>Official website</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><img src="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1793213647543-qi80aiczglk.jpg" alt="Higashimuki Shotengai" decoding="async" class="absolute inset-0 size-full object-cover"/></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">At a glance</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Where</dt><dd class="text-[15px] leading-relaxed text-charcoal">Nara</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Nearest stations</dt><dd class="text-[15px] leading-relaxed text-charcoal"><ul class="space-y-0.5"><li>Kintetsu Nara Station<span class="text-slate-500"> · 1 min walk</span></li></ul></dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Length</dt><dd class="text-[15px] leading-relaxed text-charcoal">About 230 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Roof</dt><dd class="text-[15px] leading-relaxed text-charcoal">Covered arcade</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Association</dt><dd class="text-[15px] leading-relaxed text-charcoal">奈良市東向商店街協同組合</dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">History</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">The street follows an avenue of the outer capital of Heijo-kyo. Its east side belonged to Kofukuji Temple, so houses stood only on the west side, all facing east, which is said to be where the name Higashimuki (&quot;facing east&quot;) comes from. When the Osaka Electric Tramway (today&#x27;s Kintetsu Nara Line) opened in 1914, it became the station-front street and, before the war, Nara&#x27;s busiest district. The present arcade was rebuilt in 1984.</p></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Shops on the street</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No shops have been added for this street yet.</p></section></div><aside class="space-y-8 lg:col-span-5"><div><h2 class="text-xl text-charcoal font-serif font-bold">Nearby shotengai</h2><ul class="mt-4 grid gap-3"><li><a href="/en/shotengai/higashimuki-kita-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M26.8 8.0 L26.2 22.0 L25.2 44.0" fill="none" stroke="#2E4A73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Higashimuki Kita Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">東向北商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A shopping street running north through Higashimuki-kitamachi from Omiya-dori, in front of Kintetsu Nara Station. Across Omiya-dori to the south, the Higashimuki arcade carries on.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Nara</span><span>Open street</span></span></span></a></li><li><a href="/en/shotengai/mochiido-center-town" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M26.0 44.0 L26.0 39.6 L26.0 34.4 L26.3 25.5 L26.4 19.7 L26.3 16.6 L26.1 15.3 L26.0 13.6 L25.6 8.0" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M26.0 44.0 L26.0 39.6 L26.0 34.4 L26.3 25.5 L26.4 19.7 L26.3 16.6 L26.1 15.3 L26.0 13.6 L25.6 8.0" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Mochiido Center Town</span><span lang="ja" class="block truncate text-[12px] text-slate-500">もちいどのセンター街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A 250 m shopping street leading south from Kintetsu Nara Station towards Naramachi, said to be the oldest in Nara.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Nara</span><span>Covered arcade</span></span></span></a></li><li><a href="/en/shotengai/shimomikado-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M26.1 44.0 L25.9 8.0" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M26.1 44.0 L25.9 8.0" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Shimomikado Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">下御門商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A rare sloping shopping street, with about 5 m between its ends, continuing south from Mochiido Center Town.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Nara</span><span>Covered arcade</span></span></span></a></li></ul><p class="mt-4"><a href="/en/shotengai/nara" class="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">All of Nara<span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a></p></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-serif font-bold">Something wrong or missing?</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">The map is made by the people who walk these streets. Tell us what has changed, and it will be put right.</p><div class="mt-5"><a href="/en/contact?topic=fix&amp;about=Higashimuki%20Shotengai" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>Send a correction</a></div><p class="mt-4 text-[12px] text-slate-400">Last updated 1 November 2026</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/higashimuki-shotengai","data":{"kind":"street","street":{"id":"0e387b5f-5e70-4cfa-995e-bc909b480c5f","slug":"higashimuki-shotengai","nameJp":"東向商店街","nameEn":"Higashimuki Shotengai","otherNames":["奈良市東向商店街","ひがしむき商店街"],"prefecture":"Nara","city":"奈良市","ward":null,"taglineJp":"近鉄奈良駅前から三条通まで南北に延びるアーケード。老舗や土産物店が並び、観光客でにぎわう。","taglineEn":"A covered street running south from Kintetsu Nara Station to Sanjo-dori, lined with long-established shops and souvenir stores and busy with visitors.","roofed":true,"lengthM":230,"designType":"A1","line":{"parts":[[[135.82875729204176,34.684114283453795],[135.8287300118913,34.68320459388559],[135.8287416847159,34.68204832094156]]],"points":[[135.82875729204176,34.684114283453795],[135.8287300118913,34.68320459388559],[135.8287416847159,34.68204832094156]]},"shops":0,"historyJp":"平城京の外京の六坊大路にあたる。通りの東側は興福寺の境内だったため家は西側にだけ建ち、みな東を向いていたことが「東向」の名の由来とされる。1914年（大正3年）に大阪電気軌道（今の近鉄奈良線）が開通すると駅前の商店街として栄え、戦前には奈良一の繁華街になった。今のアーケードは1984年に建て直されたもの。","historyEn":"The street follows an avenue of the outer capital of Heijo-kyo. Its east side belonged to Kofukuji Temple, so houses stood only on the west side, all facing east, which is said to be where the name Higashimuki (\"facing east\") comes from. When the Osaka Electric Tramway (today's Kintetsu Nara Line) opened in 1914, it became the station-front street and, before the war, Nara's busiest district. The present arcade was rebuilt in 1984.","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":null,"associationJp":"奈良市東向商店街協同組合","associationEn":null,"website":"https://higashimuki.jp/index.html","instagram":null,"photo":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1793213647543-qi80aiczglk.jpg","usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":null,"visitTipEn":null,"manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":null,"pedestrianEn":null,"stations":[{"nameJp":"近鉄奈良","nameEn":"Kintetsu Nara","kind":"train","metres":20}],"centre":[135.82873,34.683205],"updatedAt":"2026-11-01T18:25:00.278467+00:00"},"shops":[],"events":[],"nearby":[{"id":"36aade59-b85a-4b70-a2aa-7cca2db40d90","slug":"higashimuki-kita-shotengai","nameJp":"東向北商店街","nameEn":"Higashimuki Kita Shotengai","otherNames":[],"prefecture":"Nara","city":"奈良市","ward":null,"taglineJp":"近鉄奈良駅前の大宮通りから北へ、東向北町を延びる商店街。大宮通りを挟んだ南には東向商店街のアーケードが続く。","taglineEn":"A shopping street running north through Higashimuki-kitamachi from Omiya-dori, in front of Kintetsu Nara Station. Across Omiya-dori to the south, the Higashimuki arcade carries on.","roofed":false,"lengthM":121,"designType":"B1","line":{"parts":[[[135.8288432508927,34.68564680547277],[135.82882151876487,34.6852244216912],[135.8287859571028,34.68455835057958]]],"points":[[135.8288432508927,34.68564680547277],[135.82882151876487,34.6852244216912],[135.8287859571028,34.68455835057958]]},"shops":0},{"id":"65936535-f40e-45e9-bbe8-f69b8586600f","slug":"mochiido-center-town","nameJp":"もちいどのセンター街","nameEn":"Mochiido Center Town","otherNames":[],"prefecture":"Nara","city":"奈良市","ward":null,"taglineJp":"近鉄奈良駅から南へ、ならまちへと続く約250mの商店街。奈良で最も古い商店街といわれる。","taglineEn":"A 250 m shopping street leading south from Kintetsu Nara Station towards Naramachi, said to be the oldest in Nara.","roofed":true,"lengthM":254,"designType":"A1","line":{"parts":[[[135.82902643948802,34.679666303996896],[135.82902643948802,34.67994535890375],[135.82902643948802,34.680271444345024],[135.8290480081402,34.68083827932146],[135.829051952248,34.68120131048312],[135.8290478864593,34.681398572240454],[135.8290356892423,34.681484734489885],[135.82902450832228,34.681586708497605],[135.8289964629111,34.68194406668725]]],"points":[[135.82902643948802,34.679666303996896],[135.82902643948802,34.67994535890375],[135.82902643948802,34.680271444345024],[135.8290480081402,34.68083827932146],[135.829051952248,34.68120131048312],[135.8290478864593,34.681398572240454],[135.8290356892423,34.681484734489885],[135.82902450832228,34.681586708497605],[135.8289964629111,34.68194406668725]]},"shops":0},{"id":"55bfa5f8-2bdf-47f0-a3d6-32dcb4eb75c6","slug":"shimomikado-shotengai","nameJp":"下御門商店街","nameEn":"Shimomikado Shotengai","otherNames":[],"prefecture":"Nara","city":"奈良市","ward":null,"taglineJp":"高低差が約5mある坂道の商店街。もちいどのセンター街の南に続く。","taglineEn":"A rare sloping shopping street, with about 5 m between its ends, continuing south from Mochiido Center Town.","roofed":true,"lengthM":89,"designType":"A1","line":{"parts":[[[135.82902854407615,34.67882860581855],[135.82902570446186,34.679626073782615]]],"points":[[135.82902854407615,34.67882860581855],[135.82902570446186,34.679626073782615]]},"shops":0}]}}</script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>滋賀県の商店街一覧（3か所）| 商店街ド</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="滋賀県の商店街3か所を地図とあわせて紹介。丸屋町商店街、菱屋町商店街、長等商店街など、それぞれのお店、歴史、アクセス、イベントを掲載しています。" />
+  <link rel="canonical" href="https://shotengaido.jp/shotengai/shiga" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/shiga" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/shiga" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/shiga" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/shotengai/shiga" />
+  <meta property="og:title"       content="滋賀県の商店街一覧（3か所）| 商店街ド" />
+  <meta property="og:description" content="滋賀県の商店街3か所を地図とあわせて紹介。丸屋町商店街、菱屋町商店街、長等商店街など、それぞれのお店、歴史、アクセス、イベントを掲載しています。" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="滋賀県の商店街一覧（3か所）| 商店街ド" />
+  <meta property="og:locale"      content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name"   content="商店街ド" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/shotengai/shiga" />
+  <meta name="twitter:title"       content="滋賀県の商店街一覧（3か所）| 商店街ド" />
+  <meta name="twitter:description" content="滋賀県の商店街3か所を地図とあわせて紹介。丸屋町商店街、菱屋町商店街、長等商店街など、それぞれのお店、歴史、アクセス、イベントを掲載しています。" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"ItemList","name":"滋賀県の商店街一覧（3か所）| 商店街ド","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"name":"丸屋町商店街","url":"https://shotengaido.jp/shotengai/maruyacho-shotengai"},{"@type":"ListItem","position":2,"name":"菱屋町商店街","url":"https://shotengaido.jp/shotengai/hishiyacho-shotengai"},{"@type":"ListItem","position":3,"name":"長等商店街","url":"https://shotengaido.jp/shotengai/nagara-shotengai"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"商店街ド","item":"https://shotengaido.jp/"},{"@type":"ListItem","position":2,"name":"商店街一覧","item":"https://shotengaido.jp/shotengai"},{"@type":"ListItem","position":3,"name":"滋賀県","item":"https://shotengaido.jp/shotengai/shiga"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><div class="bg-cream"><section class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="パンくずリスト"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">商店街ド</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">商店街一覧</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">滋賀県</span></li></ol></nav><div class="mt-8 max-w-3xl"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>地図にあるすべての商店街</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-sans font-[900]">滋賀県の商店街</h1><p class="mt-5 text-[15px] leading-[1.95] text-slate-600 md:text-lg">地図にある滋賀県の商店街3か所を、市区町村ごとに。それぞれのページで、お店、歴史、アクセス、イベントを紹介しています。</p></div></section><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto max-w-7xl space-y-14 px-6"><section><h2 class="text-2xl tracking-tight text-charcoal md:text-3xl font-sans font-[900]">大津市<!-- --> <span class="text-base text-slate-400">3か所</span></h2><ul class="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3"><li><a href="/shotengai/maruyacho-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M8.0 21.6 L19.9 24.5 L44.0 30.4" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8.0 21.6 L19.9 24.5 L44.0 30.4" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">丸屋町商店街</span><span lang="en" class="block truncate text-[12px] text-slate-500">Maruyacho Shotengai</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">大津ナカマチ商店街の東の端。「ふれあいの街」を掲げ、大津祭曳山展示館がある。</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>大津市</span><span>アーケード</span></span></span></a></li><li><a href="/shotengai/nagara-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 28.7 L26.4 24.4 L22.4 23.9 L16.1 23.6 L8.0 23.3" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44.0 28.7 L26.4 24.4 L22.4 23.9 L16.1 23.6 L8.0 23.3" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">長等商店街</span><span lang="en" class="block truncate text-[12px] text-slate-500">Nagara Shotengai</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">大津ナカマチ商店街の西の端。京阪三井寺駅から歩いて5分ほど。</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>大津市</span><span>アーケード</span></span></span></a></li><li><a href="/shotengai/hishiyacho-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 30.2 L27.7 26.2 L8.0 21.8" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44.0 30.2 L27.7 26.2 L8.0 21.8" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">菱屋町商店街</span><span lang="en" class="block truncate text-[12px] text-slate-500">Hishiyacho Shotengai</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">大津ナカマチ商店街の真ん中、丸屋町と長等に挟まれたアーケード。</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>大津市</span><span>アーケード</span></span></span></a></li></ul></section></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></div></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/shiga","data":{"kind":"list","prefecture":"Shiga","streets":[{"id":"64e956c1-f05a-42cf-b10b-d4b73e06d2ee","slug":"maruyacho-shotengai","nameJp":"丸屋町商店街","nameEn":"Maruyacho Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の東の端。「ふれあいの街」を掲げ、大津祭曳山展示館がある。","taglineEn":"The eastern end of Otsu's Nakamachi arcade, a neighbourly street that is home to the Otsu Festival float museum.","roofed":true,"lengthM":197,"designType":"A1","line":{"parts":[[[135.86237914561053,35.00873974816369],[135.8630738687799,35.00859749226123],[135.86448140686957,35.00831594339111]]],"points":[[135.86237914561053,35.00873974816369],[135.8630738687799,35.00859749226123],[135.86448140686957,35.00831594339111]]},"shops":0},{"id":"6c29c95d-a3fd-4602-ab45-b7b7ec1d98de","slug":"hishiyacho-shotengai","nameJp":"菱屋町商店街","nameEn":"Hishiyacho Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の真ん中、丸屋町と長等に挟まれたアーケード。","taglineEn":"The middle of Otsu's Nakamachi arcade, between Maruyacho and Nagara.","roofed":true,"lengthM":162,"designType":"A1","line":{"parts":[[[135.86221266571562,35.00877110188989],[135.86142825630094,35.00892929377292],[135.8604833153425,35.009105396627064]]],"points":[[135.86221266571562,35.00877110188989],[135.86142825630094,35.00892929377292],[135.8604833153425,35.009105396627064]]},"shops":0},{"id":"44da2e8c-9103-4ad2-8940-c1f182831006","slug":"nagara-shotengai","nameJp":"長等商店街","nameEn":"Nagara Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の西の端。京阪三井寺駅から歩いて5分ほど。","taglineEn":"The western end of Otsu's Nakamachi arcade, about five minutes' walk from Keihan Miidera Station.","roofed":true,"lengthM":202,"designType":"A1","line":{"parts":[[[135.8604833153425,35.009105396627064],[135.85941302853018,35.00931756154124],[135.8591704791985,35.00934310381385],[135.85878933093613,35.00935729393906],[135.8582990347885,35.00937148408494]]],"points":[[135.8604833153425,35.009105396627064],[135.85941302853018,35.00931756154124],[135.8591704791985,35.00934310381385],[135.85878933093613,35.00935729393906],[135.8582990347885,35.00937148408494]]},"shops":0}]}}</script>
+</body>
+</html>

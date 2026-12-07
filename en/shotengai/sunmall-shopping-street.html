@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunmall Shopping Street: shops, map and how to get there | Otaru | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="Sunmall Shopping Street in Otaru, Hokkaido: its history and how to get there. A long-established shopping street in the heart of Otaru." />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/sunmall-shopping-street" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/sunmall-shopping-street" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/sunmall-shopping-street" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/sunmall-shopping-street" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/sunmall-shopping-street" />
+  <meta property="og:title"       content="Sunmall Shopping Street: shops, map and how to get there | Otaru | Shotengaido" />
+  <meta property="og:description" content="Sunmall Shopping Street in Otaru, Hokkaido: its history and how to get there. A long-established shopping street in the heart of Otaru." />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Sunmall Shopping Street: shops, map and how to get there | Otaru | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/sunmall-shopping-street" />
+  <meta name="twitter:title"       content="Sunmall Shopping Street: shops, map and how to get there | Otaru | Shotengaido" />
+  <meta name="twitter:description" content="Sunmall Shopping Street in Otaru, Hokkaido: its history and how to get there. A long-established shopping street in the heart of Otaru." />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/en/shotengai/sunmall-shopping-street#street","name":"Sunmall Shopping Street","alternateName":["サンモール一番街"],"description":"From 1917, when the Kono kimono shop (later the New Ginza department store) moved here, leading kimono merchants followed, and in the Taisho era this became Otaru's main shopping street. Trade fell after a shopping centre opened at Otaru Station in 1975, and New Ginza closed in 1988. A redevelopment in 1990 reopened the street as Otaru Sunmall Ichibangai, with a retractable arcade.","url":"https://shotengaido.jp/en/shotengai/sunmall-shopping-street","image":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1792175978824-qb9104izs4.jpg","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"Hokkaido","addressLocality":"Otaru"},"geo":{"@type":"GeoCoordinates","latitude":43.194883,"longitude":140.998731},"hasMap":"https://map.shotengaido.jp/?street=sunmall-shopping-street","isAccessibleForFree":true,"publicAccess":true,"sameAs":"https://sunmall-st.com/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Hokkaido","item":"https://shotengaido.jp/en/shotengai/hokkaido"},{"@type":"ListItem","position":4,"name":"Sunmall Shopping Street","item":"https://shotengaido.jp/en/shotengai/sunmall-shopping-street"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><link rel="preload" as="image" href="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1792175978824-qb9104izs4.jpg"/><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai/hokkaido" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Hokkaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Sunmall Shopping Street</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Otaru, Hokkaido</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Sunmall Shopping Street</h1><p lang="ja" class="mt-3 text-base font-bold text-slate-500 md:text-lg">サンモール一番街</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">A long-established shopping street in the heart of Otaru.</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=sunmall-shopping-street" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>See it on the map</a><a href="https://sunmall-st.com/" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">open_in_new</span>Official website</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><img src="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1792175978824-qb9104izs4.jpg" alt="Sunmall Shopping Street" decoding="async" class="absolute inset-0 size-full object-cover"/></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">At a glance</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Where</dt><dd class="text-[15px] leading-relaxed text-charcoal">Otaru, Hokkaido</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Length</dt><dd class="text-[15px] leading-relaxed text-charcoal">About 168 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Roof</dt><dd class="text-[15px] leading-relaxed text-charcoal">Covered arcade</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Association</dt><dd class="text-[15px] leading-relaxed text-charcoal">小樽サンモール一番街商店街振興組合</dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">History</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">From 1917, when the Kono kimono shop (later the New Ginza department store) moved here, leading kimono merchants followed, and in the Taisho era this became Otaru&#x27;s main shopping street. Trade fell after a shopping centre opened at Otaru Station in 1975, and New Ginza closed in 1988. A redevelopment in 1990 reopened the street as Otaru Sunmall Ichibangai, with a retractable arcade.</p></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Before you go</h2><div class="mt-4 space-y-4"><p class="text-[15px] text-slate-700"><span class="font-bold text-charcoal">Car-free hours<!-- -->: </span>10:00 - 07:00</p></div></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Shops on the street</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No shops have been added for this street yet.</p></section></div><aside class="space-y-8 lg:col-span-5"><div><h2 class="text-xl text-charcoal font-serif font-bold">Nearby shotengai</h2><ul class="mt-4 grid gap-3"><li><a href="/en/shotengai/hanazono-ginza-shopping-street" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M18.1 8.0 L23.8 21.0 L31.3 38.9 L33.9 44.0" fill="none" stroke="#4E79A7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Hanazono Ginza Shopping Street</span><span lang="ja" class="block truncate text-[12px] text-slate-500">花園銀座商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">An open-air shopping street in Hanazono, Otaru, nicknamed &quot;Hanagin&quot;. The main shop of Niikuraya, known for its Hanazono dango, is here.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Otaru</span><span>Open street</span></span></span></a></li><li><a href="/en/shotengai/miyako-dori-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M19.3 8.0 L21.2 14.7 L23.8 23.1 L26.1 28.6 L27.7 32.4 L30.3 38.4 L32.7 44.0" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19.3 8.0 L21.2 14.7 L23.8 23.1 L26.1 28.6 L27.7 32.4 L30.3 38.4 L32.7 44.0" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Miyako dori Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">小樽都通り商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A shopping street in central Otaru, the second-oldest arcaded shopping street in Hokkaido.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Otaru</span><span>Covered arcade</span></span></span></a></li></ul><p class="mt-4"><a href="/en/shotengai/hokkaido" class="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">All of Hokkaido<span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a></p></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-serif font-bold">Something wrong or missing?</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">The map is made by the people who walk these streets. Tell us what has changed, and it will be put right.</p><div class="mt-5"><a href="/en/contact?topic=fix&amp;about=Sunmall%20Shopping%20Street" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>Send a correction</a></div><p class="mt-4 text-[12px] text-slate-400">Last updated 15 November 2026</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/sunmall-shopping-street","data":{"kind":"street","street":{"id":"33e4c0dc-15f7-413f-8614-d7b39762f001","slug":"sunmall-shopping-street","nameJp":"サンモール一番街","nameEn":"Sunmall Shopping Street","otherNames":[],"prefecture":"Hokkaido","city":"小樽市","ward":null,"taglineJp":"古くから親しまれている小樽の中心商店街。","taglineEn":"A long-established shopping street in the heart of Otaru.","roofed":true,"lengthM":168,"designType":"A1","line":{"parts":[[[140.99827027932622,43.195710540748166],[140.99844878790378,43.195381584211646],[140.99873142648556,43.19488272366317],[140.99908348506966,43.19432601939559]]],"points":[[140.99827027932622,43.195710540748166],[140.99844878790378,43.195381584211646],[140.99873142648556,43.19488272366317],[140.99908348506966,43.19432601939559]]},"shops":0,"historyJp":"1917年（大正6年）に河野呉服店（のちのニューギンザ百貨店）が移ってきたのを皮切りに有力な呉服店が相次いで進出し、大正時代には小樽の買い物の中心になった。1975年に小樽駅前にショッピングセンターができると客足が減り、1988年にはニューギンザ百貨店が閉店した。1990年の再開発で、開閉式のアーケードを備えた「小樽サンモール一番街」として生まれ変わった。","historyEn":"From 1917, when the Kono kimono shop (later the New Ginza department store) moved here, leading kimono merchants followed, and in the Taisho era this became Otaru's main shopping street. Trade fell after a shopping centre opened at Otaru Station in 1975, and New Ginza closed in 1988. A redevelopment in 1990 reopened the street as Otaru Sunmall Ichibangai, with a retractable arcade.","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":null,"associationJp":"小樽サンモール一番街商店街振興組合","associationEn":null,"website":"https://sunmall-st.com/","instagram":null,"photo":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1792175978824-qb9104izs4.jpg","usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":null,"visitTipEn":null,"manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":"10:00 - 07:00","pedestrianEn":"10:00 - 07:00","stations":[],"centre":[140.998731,43.194883],"updatedAt":"2026-11-15T10:04:53.366636+00:00"},"shops":[],"events":[],"nearby":[{"id":"a0a59693-d4d8-4e71-a3ba-13f700b75458","slug":"hanazono-ginza-shopping-street","nameJp":"花園銀座商店街","nameEn":"Hanazono Ginza Shopping Street","otherNames":["花銀"],"prefecture":"Hokkaido","city":"小樽市","ward":null,"taglineJp":"小樽・花園にある、アーケードのない商店街。「花銀」とも呼ばれ、花園だんごで知られる新倉屋の本店がある。","taglineEn":"An open-air shopping street in Hanazono, Otaru, nicknamed \"Hanagin\". The main shop of Niikuraya, known for its Hanazono dango, is here.","roofed":false,"lengthM":117,"designType":"B2","line":{"parts":[[[140.99922223951074,43.194113522667664],[140.99942894880633,43.19376588618749],[140.99970612717908,43.19328809685862],[140.99980008595105,43.1931528081611]]],"points":[[140.99922223951074,43.194113522667664],[140.99942894880633,43.19376588618749],[140.99970612717908,43.19328809685862],[140.99980008595105,43.1931528081611]]},"shops":0},{"id":"5ef841e9-b4a0-4c06-badd-096793bd04d2","slug":"miyako-dori-shotengai","nameJp":"小樽都通り商店街","nameEn":"Miyako dori Shotengai","otherNames":[],"prefecture":"Hokkaido","city":"小樽市","ward":null,"taglineJp":"アーケードのある商店街としては北海道で2番目に古い歴史を持つ、小樽の中心部の商店街。","taglineEn":"A shopping street in central Otaru, the second-oldest arcaded shopping street in Hokkaido.","roofed":true,"lengthM":313,"designType":"A1","line":{"parts":[[[140.99604873342037,43.198237017455256],[140.99624246984945,43.19774417511951],[140.99649775535602,43.19712848926892],[140.99673221262418,43.196727625365895],[140.9968946687112,43.19644662266184],[140.9971534904399,43.19601040903086],[140.99739212733965,43.195600674511695]]],"points":[[140.99604873342037,43.198237017455256],[140.99624246984945,43.19774417511951],[140.99649775535602,43.19712848926892],[140.99673221262418,43.196727625365895],[140.9968946687112,43.19644662266184],[140.9971534904399,43.19601040903086],[140.99739212733965,43.195600674511695]]},"shops":0}]}}</script>
+</body>
+</html>

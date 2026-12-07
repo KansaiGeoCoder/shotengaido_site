@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maruyacho Shotengai: shops, map and how to get there | Otsu | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="Maruyacho Shotengai in Otsu, Shiga: its history, how to get there and what is on. The eastern end of Otsu's Nakamachi arcade, a neighbourly street that is home to the Ot…" />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/maruyacho-shotengai" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/maruyacho-shotengai" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/maruyacho-shotengai" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/maruyacho-shotengai" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/maruyacho-shotengai" />
+  <meta property="og:title"       content="Maruyacho Shotengai: shops, map and how to get there | Otsu | Shotengaido" />
+  <meta property="og:description" content="Maruyacho Shotengai in Otsu, Shiga: its history, how to get there and what is on. The eastern end of Otsu's Nakamachi arcade, a neighbourly street that is home to the Ot…" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Maruyacho Shotengai: shops, map and how to get there | Otsu | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/maruyacho-shotengai" />
+  <meta name="twitter:title"       content="Maruyacho Shotengai: shops, map and how to get there | Otsu | Shotengaido" />
+  <meta name="twitter:description" content="Maruyacho Shotengai in Otsu, Shiga: its history, how to get there and what is on. The eastern end of Otsu's Nakamachi arcade, a neighbourly street that is home to the Ot…" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/en/shotengai/maruyacho-shotengai#street","name":"Maruyacho Shotengai","alternateName":["丸屋町商店街","大津ナカマチ商店街"],"description":"Otsu's Nakamachi arcade, three shopping streets in a row (Maruyacho, Hishiyacho and Nagara), lies at the heart of \"Otsu Hyakucho\", the town that thrived as a post station on the Tokaido in the Edo period. Until Japan's high-growth years it drew shoppers from a wide area. Maruyacho is home to the museum of the Otsu Festival's floats.","url":"https://shotengaido.jp/en/shotengai/maruyacho-shotengai","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"Shiga","addressLocality":"Otsu"},"geo":{"@type":"GeoCoordinates","latitude":35.008597,"longitude":135.863074},"hasMap":"https://map.shotengaido.jp/?street=maruyacho-shotengai","isAccessibleForFree":true,"publicAccess":true,"sameAs":"https://maruyacho.com/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Shiga","item":"https://shotengaido.jp/en/shotengai/shiga"},{"@type":"ListItem","position":4,"name":"Maruyacho Shotengai","item":"https://shotengaido.jp/en/shotengai/maruyacho-shotengai"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai/shiga" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shiga</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Maruyacho Shotengai</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Otsu, Shiga</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Maruyacho Shotengai</h1><p lang="ja" class="mt-3 text-base font-bold text-slate-500 md:text-lg">丸屋町商店街</p><p class="mt-2 text-[14px] text-slate-500">Also known as<!-- -->: <!-- -->大津ナカマチ商店街</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">The eastern end of Otsu&#x27;s Nakamachi arcade, a neighbourly street that is home to the Otsu Festival float museum.</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=maruyacho-shotengai" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>See it on the map</a><a href="https://maruyacho.com/" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">open_in_new</span>Official website</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><svg width="280" height="210" viewBox="0 0 280 210" class="" aria-hidden="true"><path d="M14.0 74.0 L97.3 94.8 L266.0 136.0" fill="none" stroke="#EDAD08" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.0 74.0 L97.3 94.8 L266.0 136.0" fill="none" stroke="#faf6ee" stroke-width="6" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">At a glance</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Where</dt><dd class="text-[15px] leading-relaxed text-charcoal">Otsu, Shiga</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Length</dt><dd class="text-[15px] leading-relaxed text-charcoal">About 197 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Roof</dt><dd class="text-[15px] leading-relaxed text-charcoal">Covered arcade</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Association</dt><dd class="text-[15px] leading-relaxed text-charcoal">丸屋町商店街振興組合</dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">History</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">Otsu&#x27;s Nakamachi arcade, three shopping streets in a row (Maruyacho, Hishiyacho and Nagara), lies at the heart of &quot;Otsu Hyakucho&quot;, the town that thrived as a post station on the Tokaido in the Edo period. Until Japan&#x27;s high-growth years it drew shoppers from a wide area. Maruyacho is home to the museum of the Otsu Festival&#x27;s floats.</p></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Before you go</h2><div class="mt-4 space-y-4"><p class="text-[15px] text-slate-700"><span class="font-bold text-charcoal">Car-free hours<!-- -->: </span>12:00 - 20:00</p></div></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Shops on the street</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No shops have been added for this street yet.</p></section></div><aside class="space-y-8 lg:col-span-5"><div class="rounded-[0.875rem] border shadow-warm bg-white border-beige  p-6"><h2 class="text-xl text-charcoal font-serif font-bold">Events</h2><ul class="mt-2 divide-y divide-beige"><li class="py-3.5"><h3 lang="en" class="text-[15px] font-black leading-snug text-charcoal">Otsu 100-Yen Shopping Street</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">Every year</p><p class="mt-1.5"><a href="https://otsu-nakamachi.com/r80905/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">Announcement<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li><li class="py-3.5"><h3 lang="en" class="text-[15px] font-black leading-snug text-charcoal">Otsu Hyakucho Festival</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">Every year</p><p class="mt-1.5"><a href="https://otsu-nakamachi.com/r80620/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">Announcement<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li><li class="py-3.5"><h3 lang="en" class="text-[15px] font-black leading-snug text-charcoal">Night market and Bon dance</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">Every year</p><p class="mt-1.5"><a href="https://otsu-nakamachi.com/r80801/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">Announcement<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li></ul></div><div><h2 class="text-xl text-charcoal font-serif font-bold">Nearby shotengai</h2><ul class="mt-4 grid gap-3"><li><a href="/en/shotengai/hishiyacho-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 30.2 L27.7 26.2 L8.0 21.8" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44.0 30.2 L27.7 26.2 L8.0 21.8" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Hishiyacho Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">菱屋町商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">The middle of Otsu&#x27;s Nakamachi arcade, between Maruyacho and Nagara.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Otsu</span><span>Covered arcade</span></span></span></a></li><li><a href="/en/shotengai/nagara-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 28.7 L26.4 24.4 L22.4 23.9 L16.1 23.6 L8.0 23.3" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44.0 28.7 L26.4 24.4 L22.4 23.9 L16.1 23.6 L8.0 23.3" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Nagara Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">長等商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">The western end of Otsu&#x27;s Nakamachi arcade, about five minutes&#x27; walk from Keihan Miidera Station.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Otsu</span><span>Covered arcade</span></span></span></a></li></ul><p class="mt-4"><a href="/en/shotengai/shiga" class="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">All of Shiga<span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a></p></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-serif font-bold">Something wrong or missing?</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">The map is made by the people who walk these streets. Tell us what has changed, and it will be put right.</p><div class="mt-5"><a href="/en/contact?topic=fix&amp;about=Maruyacho%20Shotengai" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>Send a correction</a></div><p class="mt-4 text-[12px] text-slate-400">Last updated 21 October 2026</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/maruyacho-shotengai","data":{"kind":"street","street":{"id":"64e956c1-f05a-42cf-b10b-d4b73e06d2ee","slug":"maruyacho-shotengai","nameJp":"丸屋町商店街","nameEn":"Maruyacho Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の東の端。「ふれあいの街」を掲げ、大津祭曳山展示館がある。","taglineEn":"The eastern end of Otsu's Nakamachi arcade, a neighbourly street that is home to the Otsu Festival float museum.","roofed":true,"lengthM":197,"designType":"A1","line":{"parts":[[[135.86237914561053,35.00873974816369],[135.8630738687799,35.00859749226123],[135.86448140686957,35.00831594339111]]],"points":[[135.86237914561053,35.00873974816369],[135.8630738687799,35.00859749226123],[135.86448140686957,35.00831594339111]]},"shops":0,"historyJp":"丸屋町・菱屋町・長等の3つの商店街が東西に連なる「大津ナカマチ商店街」は、江戸時代に東海道の宿場町として栄えた「大津百町」の中心にある。高度経済成長期までは、広い地域から買い物客が集まった。丸屋町の通りには、大津祭の曳山を紹介する大津祭曳山展示館がある。","historyEn":"Otsu's Nakamachi arcade, three shopping streets in a row (Maruyacho, Hishiyacho and Nagara), lies at the heart of \"Otsu Hyakucho\", the town that thrived as a post station on the Tokaido in the Edo period. Until Japan's high-growth years it drew shoppers from a wide area. Maruyacho is home to the museum of the Otsu Festival's floats.","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":null,"associationJp":"丸屋町商店街振興組合","associationEn":null,"website":"https://maruyacho.com/","instagram":null,"photo":null,"usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":null,"visitTipEn":null,"manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":"12:00 - 20:00","pedestrianEn":"12:00 - 20:00","stations":[],"centre":[135.863074,35.008597],"updatedAt":"2026-10-21T21:37:05.11522+00:00"},"shops":[],"events":[{"titleJp":"大津100円商店街","titleEn":"Otsu 100-Yen Shopping Street","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://otsu-nakamachi.com/r80905/"},{"titleJp":"大津百町まつり","titleEn":"Otsu Hyakucho Festival","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://otsu-nakamachi.com/r80620/"},{"titleJp":"夜市と盆踊り","titleEn":"Night market and Bon dance","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://otsu-nakamachi.com/r80801/"}],"nearby":[{"id":"6c29c95d-a3fd-4602-ab45-b7b7ec1d98de","slug":"hishiyacho-shotengai","nameJp":"菱屋町商店街","nameEn":"Hishiyacho Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の真ん中、丸屋町と長等に挟まれたアーケード。","taglineEn":"The middle of Otsu's Nakamachi arcade, between Maruyacho and Nagara.","roofed":true,"lengthM":162,"designType":"A1","line":{"parts":[[[135.86221266571562,35.00877110188989],[135.86142825630094,35.00892929377292],[135.8604833153425,35.009105396627064]]],"points":[[135.86221266571562,35.00877110188989],[135.86142825630094,35.00892929377292],[135.8604833153425,35.009105396627064]]},"shops":0},{"id":"44da2e8c-9103-4ad2-8940-c1f182831006","slug":"nagara-shotengai","nameJp":"長等商店街","nameEn":"Nagara Shotengai","otherNames":["大津ナカマチ商店街"],"prefecture":"Shiga","city":"大津市","ward":null,"taglineJp":"大津ナカマチ商店街の西の端。京阪三井寺駅から歩いて5分ほど。","taglineEn":"The western end of Otsu's Nakamachi arcade, about five minutes' walk from Keihan Miidera Station.","roofed":true,"lengthM":202,"designType":"A1","line":{"parts":[[[135.8604833153425,35.009105396627064],[135.85941302853018,35.00931756154124],[135.8591704791985,35.00934310381385],[135.85878933093613,35.00935729393906],[135.8582990347885,35.00937148408494]]],"points":[[135.8604833153425,35.009105396627064],[135.85941302853018,35.00931756154124],[135.8591704791985,35.00934310381385],[135.85878933093613,35.00935729393906],[135.8582990347885,35.00937148408494]]},"shops":0}]}}</script>
+</body>
+</html>

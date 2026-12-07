@@ -11,7 +11,7 @@
 })();</script>
 
   <script>(() => {
-  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/\/+$/, '') || '/'];
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
   if (!queries || new URLSearchParams(location.search).has('p')) return;
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
   window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
@@ -28,6 +28,12 @@
   <meta name="theme-color" content="#bc002d">
   <meta name="description" content="地図にある商店街の祭り、市、セール。これからの催しと毎年の行事を、それぞれの商店街の告知ページとあわせて。" />
   <link rel="canonical" href="https://shotengaido.jp/events" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/events" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/events" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/events" />
 
   <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
   <meta property="og:type"        content="website" />
@@ -37,10 +43,13 @@
   <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt"   content="商店街ド | みんなでつくる日本の商店街マップ" />
+  <meta property="og:image:alt"   content="イベント | 商店街ド" />
   <meta property="og:locale"      content="ja_JP" />
   <meta property="og:locale:alternate" content="en_US" />
-  <meta property="og:site_name"   content="Shotengaido" />
+  <meta property="og:site_name"   content="商店街ド" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card"        content="summary_large_image" />
@@ -55,13 +64,14 @@
     (function () {
       var p = new URLSearchParams(window.location.search).get('p');
       if (p) window.history.replaceState(null, '', p + window.location.hash);
-      // Which placeholder to draw below until the site's code runs: the home page's or a page's.
-      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/\/+$/, '') ? 'page' : 'home');
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
     })();
   </script>
-  <script type="module" crossorigin src="/assets/index-tAQ3F5Hm.js"></script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
-  <link rel="stylesheet" crossorigin href="/assets/index-CghuzYC1.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
   <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
 </noscript>
 </head>

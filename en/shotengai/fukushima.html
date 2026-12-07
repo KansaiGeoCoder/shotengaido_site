@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shotengai in Fukushima: 1 shopping streets | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="1 shotengai in Fukushima: Bunka-dori Shotengai and others, each with its shops, history, how to get there and what is on." />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/fukushima" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukushima" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukushima" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukushima" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/fukushima" />
+  <meta property="og:title"       content="Shotengai in Fukushima: 1 shopping streets | Shotengaido" />
+  <meta property="og:description" content="1 shotengai in Fukushima: Bunka-dori Shotengai and others, each with its shops, history, how to get there and what is on." />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Shotengai in Fukushima: 1 shopping streets | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/fukushima" />
+  <meta name="twitter:title"       content="Shotengai in Fukushima: 1 shopping streets | Shotengaido" />
+  <meta name="twitter:description" content="1 shotengai in Fukushima: Bunka-dori Shotengai and others, each with its shops, history, how to get there and what is on." />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"ItemList","name":"Shotengai in Fukushima: 1 shopping streets","numberOfItems":1,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bunka-dori Shotengai","url":"https://shotengaido.jp/en/shotengai/fukushima-bunka-dori-shotengai"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Fukushima","item":"https://shotengaido.jp/en/shotengai/fukushima"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><div class="bg-cream"><section class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Fukushima</span></li></ol></nav><div class="mt-8 max-w-3xl"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Every street on the map</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Shotengai in Fukushima</h1><p class="mt-5 text-[15px] leading-[1.95] text-slate-600 md:text-lg">1 shopping street in Fukushima on the map, by city and ward. Each has its own page: its shops, its history, how to get there, and what is on.</p></div></section><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto max-w-7xl space-y-14 px-6"><section><h2 class="text-2xl tracking-tight text-charcoal md:text-3xl font-serif font-bold">Fukushima<!-- --> <span class="text-base text-slate-400">1 street</span></h2><ul class="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3"><li><a href="/en/shotengai/fukushima-bunka-dori-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 26.6 L35.3 26.3 L33.9 26.1 L29.7 25.9 L24.3 25.8 L22.0 25.8 L17.4 25.8 L8.0 25.4" fill="none" stroke="#4E79A7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Bunka-dori Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">福島市文化通り商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A short, stone-paved one-way street running east from Paseo 470 in Okitamachi to Kencho-dori in Shinmachi and Omachi, with about 70 shops.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Fukushima</span><span>Open street</span></span></span></a></li></ul></section></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></div></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/fukushima","data":{"kind":"list","prefecture":"Fukushima","streets":[{"id":"66358cfd-22c6-4861-8493-627f3894fad6","slug":"fukushima-bunka-dori-shotengai","nameJp":"福島市文化通り商店街","nameEn":"Bunka-dori Shotengai","otherNames":[],"prefecture":"Fukushima","city":"福島市","ward":null,"taglineJp":"置賜町のパセオ470から新町・大町の県庁通りまで東へ延びる、石畳の一方通行の通り。約70の店が並ぶ。","taglineEn":"A short, stone-paved one-way street running east from Paseo 470 in Okitamachi to Kencho-dori in Shinmachi and Omachi, with about 70 shops.","roofed":false,"lengthM":274,"designType":"B2","line":{"parts":[[[140.46792743720096,37.75494267217536],[140.46717173806917,37.75496864971487],[140.46705674037548,37.754981638481226],[140.4666871049302,37.7549930036501],[140.46622095356327,37.75499949803111],[140.46602586818932,37.75500112162675],[140.46562748331985,37.75499787443606],[140.4648101771196,37.75503034774583]]],"points":[[140.46792743720096,37.75494267217536],[140.46717173806917,37.75496864971487],[140.46705674037548,37.754981638481226],[140.4666871049302,37.7549930036501],[140.46622095356327,37.75499949803111],[140.46602586818932,37.75500112162675],[140.46562748331985,37.75499787443606],[140.4648101771196,37.75503034774583]]},"shops":0}]}}</script>
+</body>
+</html>

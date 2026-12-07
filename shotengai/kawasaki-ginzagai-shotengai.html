@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>川崎銀座街｜川崎市川崎区の商店街のお店・地図・アクセス | 商店街ド</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="京急川崎駅前から市役所通りへ抜ける通りと、市役所通り沿いからなるL字形のアーケード商店街。週末にはアーケードの下でストリートライブが開かれる。 神奈川県川崎市川崎区の川崎銀座街。歴史、アクセス、イベントを地図とあわせて紹介します。" />
+  <link rel="canonical" href="https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kawasaki-ginzagai-shotengai" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai" />
+  <meta property="og:title"       content="川崎銀座街｜川崎市川崎区の商店街のお店・地図・アクセス | 商店街ド" />
+  <meta property="og:description" content="京急川崎駅前から市役所通りへ抜ける通りと、市役所通り沿いからなるL字形のアーケード商店街。週末にはアーケードの下でストリートライブが開かれる。 神奈川県川崎市川崎区の川崎銀座街。歴史、アクセス、イベントを地図とあわせて紹介します。" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="川崎銀座街｜川崎市川崎区の商店街のお店・地図・アクセス | 商店街ド" />
+  <meta property="og:locale"      content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name"   content="商店街ド" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai" />
+  <meta name="twitter:title"       content="川崎銀座街｜川崎市川崎区の商店街のお店・地図・アクセス | 商店街ド" />
+  <meta name="twitter:description" content="京急川崎駅前から市役所通りへ抜ける通りと、市役所通り沿いからなるL字形のアーケード商店街。週末にはアーケードの下でストリートライブが開かれる。 神奈川県川崎市川崎区の川崎銀座街。歴史、アクセス、イベントを地図とあわせて紹介します。" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai#street","name":"川崎銀座街","alternateName":["Kawasaki Ginzagai Shotengai","銀座街"],"description":"銀柳街と同じく、昭和10年頃に埋め立てられた古川の跡に開けた商店街。戦後は川崎映画街のにぎわいで人の流れが旧東海道から移り、昭和24年（1949）12月に今の川崎銀座商業協同組合の前身、川崎東銀会商業協同組合ができた。昭和26年（1951）に小美屋百貨店が駅前広場の角に移り、昭和38〜39年には銀柳街とともにアーケードが架けられた。小美屋の跡地には平成15年（2003）に商業ビルのDICEが開業した。","url":"https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"神奈川県","addressLocality":"川崎市川崎区"},"geo":{"@type":"GeoCoordinates","latitude":35.531238,"longitude":139.700613},"hasMap":"https://map.shotengaido.jp/?street=kawasaki-ginzagai-shotengai","isAccessibleForFree":true,"publicAccess":true,"sameAs":"https://www.kawasaki-ginza.com/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"商店街ド","item":"https://shotengaido.jp/"},{"@type":"ListItem","position":2,"name":"商店街一覧","item":"https://shotengaido.jp/shotengai"},{"@type":"ListItem","position":3,"name":"神奈川県","item":"https://shotengaido.jp/shotengai/kanagawa"},{"@type":"ListItem","position":4,"name":"川崎銀座街","item":"https://shotengaido.jp/shotengai/kawasaki-ginzagai-shotengai"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="パンくずリスト"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">商店街ド</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">商店街一覧</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/shotengai/kanagawa" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">神奈川県</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">川崎銀座街</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>神奈川県川崎市川崎区</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-sans font-[900]">川崎銀座街</h1><p lang="en" class="mt-3 text-base font-bold text-slate-500 md:text-lg">Kawasaki Ginzagai Shotengai</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">京急川崎駅前から市役所通りへ抜ける通りと、市役所通り沿いからなるL字形のアーケード商店街。週末にはアーケードの下でストリートライブが開かれる。</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=kawasaki-ginzagai-shotengai" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>地図で見る</a><a href="https://www.kawasaki-ginza.com/" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">open_in_new</span>公式サイト</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><svg width="280" height="210" viewBox="0 0 280 210" class="" aria-hidden="true"><path d="M223.8 14.0 L210.3 90.2 L198.4 121.5 L165.4 186.7 M56.2 149.4 L165.4 186.7 L190.8 196.0" fill="none" stroke="#EDAD08" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M223.8 14.0 L210.3 90.2 L198.4 121.5 L165.4 186.7 M56.2 149.4 L165.4 186.7 L190.8 196.0" fill="none" stroke="#faf6ee" stroke-width="6" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-sans font-[900]">基本情報</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">所在地</dt><dd class="text-[15px] leading-relaxed text-charcoal">神奈川県川崎市川崎区</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">全長</dt><dd class="text-[15px] leading-relaxed text-charcoal">約130 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">屋根</dt><dd class="text-[15px] leading-relaxed text-charcoal">アーケード</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">振興組合</dt><dd class="text-[15px] leading-relaxed text-charcoal">川崎銀座商業協同組合</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">設立</dt><dd class="text-[15px] leading-relaxed text-charcoal">1949年</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Instagram</dt><dd class="text-[15px] leading-relaxed text-charcoal"><a href="https://www.instagram.com/kawasaki_ginzagai/" target="_blank" rel="noopener noreferrer" class="font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">@<!-- -->kawasaki_ginzagai</a></dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-sans font-[900]">歴史</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">銀柳街と同じく、昭和10年頃に埋め立てられた古川の跡に開けた商店街。戦後は川崎映画街のにぎわいで人の流れが旧東海道から移り、昭和24年（1949）12月に今の川崎銀座商業協同組合の前身、川崎東銀会商業協同組合ができた。昭和26年（1951）に小美屋百貨店が駅前広場の角に移り、昭和38〜39年には銀柳街とともにアーケードが架けられた。小美屋の跡地には平成15年（2003）に商業ビルのDICEが開業した。</p></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-sans font-[900]">訪れる前に</h2><div class="mt-4 space-y-4"><p class="text-[15px] text-slate-700"><span class="font-bold text-charcoal">歩行者天国・車両通行止め<!-- -->：</span>10:00–00:00</p></div></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-sans font-[900]">商店街のお店</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">この商店街のお店は、まだ地図に追加されていません。</p></section></div><aside class="space-y-8 lg:col-span-5"><div class="rounded-[0.875rem] border shadow-warm bg-white border-beige  p-6"><h2 class="text-xl text-charcoal font-sans font-[900]">イベント</h2><ul class="mt-2 divide-y divide-beige"><li class="py-3.5"><h3 lang="ja" class="text-[15px] font-black leading-snug text-charcoal">かわさき阿波おどり</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">毎年</p><p class="mt-1.5"><a href="https://www.kawasaki-ginza.com/event/view/191" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">告知ページ<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li><li class="py-3.5"><h3 lang="ja" class="text-[15px] font-black leading-snug text-charcoal">川崎銀座街ストリートライブ（バスカーライブ）</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">毎年</p><p class="mt-1.5"><a href="https://www.kawasaki-ginza.com/event.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">告知ページ<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li><li class="py-3.5"><h3 lang="ja" class="text-[15px] font-black leading-snug text-charcoal">新春もちつき大会</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">毎年</p><p class="mt-1.5"><a href="https://www.kawasaki-ginza.com/event/view/165" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">告知ページ<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li></ul></div><div><h2 class="text-xl text-charcoal font-sans font-[900]">近くの商店街</h2><ul class="mt-4 grid gap-3"><li><a href="/shotengai/ginryugai-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M38.4 8.0 L31.7 19.9 L24.3 29.4 L22.0 32.6 L17.8 38.1 L17.0 39.3 L13.6 44.0" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M38.4 8.0 L31.7 19.9 L24.3 29.4 L22.0 32.6 L17.8 38.1 L17.0 39.3 L13.6 44.0" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">銀柳街</span><span lang="en" class="block truncate text-[12px] text-slate-500">Ginryugai Shotengai</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">市役所通りと新川通りを結ぶ、川崎駅前のアーケード商店街。入口には国内最大級といわれる花のステンドグラスのアーチが架かり、天井は開閉式になっている。</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>川崎市川崎区</span><span>アーケード</span></span></span></a></li></ul><p class="mt-4"><a href="/shotengai/kanagawa" class="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">神奈川県の商店街をすべて見る<span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a></p></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-sans font-[900]">間違いや、足りない情報はありませんか？</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">この地図は、通りを歩く人たちの手でつくっています。変わったことを教えていただければ、直します。</p><div class="mt-5"><a href="/contact?topic=fix&amp;about=%E5%B7%9D%E5%B4%8E%E9%8A%80%E5%BA%A7%E8%A1%97" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>訂正を送る</a></div><p class="mt-4 text-[12px] text-slate-400">最終更新 2026年11月4日</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/kawasaki-ginzagai-shotengai","data":{"kind":"street","street":{"id":"ad7d9c69-b95e-46ca-aa4e-1de3cf43ac2e","slug":"kawasaki-ginzagai-shotengai","nameJp":"川崎銀座街","nameEn":"Kawasaki Ginzagai Shotengai","otherNames":["銀座街"],"prefecture":"Kanagawa","city":"川崎市","ward":"川崎区","taglineJp":"京急川崎駅前から市役所通りへ抜ける通りと、市役所通り沿いからなるL字形のアーケード商店街。週末にはアーケードの下でストリートライブが開かれる。","taglineEn":"An L-shaped covered shopping street: one arm runs from Keikyu Kawasaki Station to Shiyakusho-dori, the other along Shiyakusho-dori. Musicians play under the arcade at weekends.","roofed":true,"lengthM":130,"designType":"A1","line":{"parts":[[[139.70072471733062,35.53162440487732],[139.70066493307672,35.53135073623909],[139.70061262185476,35.53123822775045],[139.70046689773648,35.531004087957044]],[[139.69998488719062,35.53113788220861],[139.70046689773648,35.531004087957044],[139.70057899321245,35.53097063935945]]],"points":[[139.70072471733062,35.53162440487732],[139.70066493307672,35.53135073623909],[139.70061262185476,35.53123822775045],[139.70046689773648,35.531004087957044],[139.69998488719062,35.53113788220861],[139.70046689773648,35.531004087957044],[139.70057899321245,35.53097063935945]]},"shops":0,"historyJp":"銀柳街と同じく、昭和10年頃に埋め立てられた古川の跡に開けた商店街。戦後は川崎映画街のにぎわいで人の流れが旧東海道から移り、昭和24年（1949）12月に今の川崎銀座商業協同組合の前身、川崎東銀会商業協同組合ができた。昭和26年（1951）に小美屋百貨店が駅前広場の角に移り、昭和38〜39年には銀柳街とともにアーケードが架けられた。小美屋の跡地には平成15年（2003）に商業ビルのDICEが開業した。","historyEn":"Like neighbouring Ginryugai, it grew on the bed of the Furukawa, a river filled in around 1935. After the war the crowds drawn by the Kawasaki cinema district moved the flow of shoppers here from the old Tokaido, and in December 1949 the Kawasaki Togin-kai cooperative, forerunner of today's Kawasaki Ginza cooperative, was founded. The Komiya department store moved to the corner of the station square in 1951, and the arcade was built together with Ginryugai's in 1963–64. The DICE building opened on the Komiya site in 2003.","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":1949,"associationJp":"川崎銀座商業協同組合","associationEn":"Kawasaki Ginza Commercial Cooperative","website":"https://www.kawasaki-ginza.com/","instagram":"kawasaki_ginzagai","photo":null,"usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":null,"visitTipEn":null,"manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":"10:00–00:00","pedestrianEn":null,"stations":[],"centre":[139.700613,35.531238],"updatedAt":"2026-11-04T20:56:47.130699+00:00"},"shops":[],"events":[{"titleJp":"かわさき阿波おどり","titleEn":"Kawasaki Awa Odori","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://www.kawasaki-ginza.com/event/view/191"},{"titleJp":"川崎銀座街ストリートライブ（バスカーライブ）","titleEn":"Kawasaki Ginzagai Street Live","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://www.kawasaki-ginza.com/event.html"},{"titleJp":"新春もちつき大会","titleEn":"New Year Mochi Pounding","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://www.kawasaki-ginza.com/event/view/165"}],"nearby":[{"id":"9bde4b78-13bb-4025-a7f8-3d0ad2d2643d","slug":"ginryugai-shotengai","nameJp":"銀柳街","nameEn":"Ginryugai Shotengai","otherNames":["川崎銀柳街"],"prefecture":"Kanagawa","city":"川崎市","ward":"川崎区","taglineJp":"市役所通りと新川通りを結ぶ、川崎駅前のアーケード商店街。入口には国内最大級といわれる花のステンドグラスのアーチが架かり、天井は開閉式になっている。","taglineEn":"A covered shopping street by Kawasaki Station linking Shiyakusho-dori and Shinkawa-dori. Its entrances have flower-themed stained-glass arches said to be among the largest in Japan, and the roof can open.","roofed":true,"lengthM":210,"designType":"A1","line":{"parts":[[[139.70026729467276,35.53073674056958],[139.6999090146316,35.53022581097717],[139.69951957548295,35.52981298890427],[139.699396394777,35.52967841931029],[139.69917640750526,35.52943992224948],[139.6991317098619,35.529386488486324],[139.69895162502263,35.52918490534745]]],"points":[[139.70026729467276,35.53073674056958],[139.6999090146316,35.53022581097717],[139.69951957548295,35.52981298890427],[139.699396394777,35.52967841931029],[139.69917640750526,35.52943992224948],[139.6991317098619,35.529386488486324],[139.69895162502263,35.52918490534745]]},"shops":0}]}}</script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omicho Market: shops, map and how to get there | Kanazawa | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="Omicho Market in Kanazawa, Ishikawa: its history, how to get there and what is on. &quot;Kanazawa's kitchen&quot; for some 300 years: about 170 shops of fish, vegetables, fruit, s…" />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/omicho-market" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/omicho-market" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/omicho-market" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/omicho-market" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/omicho-market" />
+  <meta property="og:title"       content="Omicho Market: shops, map and how to get there | Kanazawa | Shotengaido" />
+  <meta property="og:description" content="Omicho Market in Kanazawa, Ishikawa: its history, how to get there and what is on. &quot;Kanazawa's kitchen&quot; for some 300 years: about 170 shops of fish, vegetables, fruit, s…" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Omicho Market: shops, map and how to get there | Kanazawa | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/omicho-market" />
+  <meta name="twitter:title"       content="Omicho Market: shops, map and how to get there | Kanazawa | Shotengaido" />
+  <meta name="twitter:description" content="Omicho Market in Kanazawa, Ishikawa: its history, how to get there and what is on. &quot;Kanazawa's kitchen&quot; for some 300 years: about 170 shops of fish, vegetables, fruit, s…" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/en/shotengai/omicho-market#street","name":"Omicho Market","alternateName":["近江町市場","おみちょ"],"description":"The market dates its beginning to 1721, when markets scattered along the Sai and Asano rivers were gathered at Omicho, and it has been \"Kanazawa's kitchen\" for some 300 years since. In 1966 the wholesalers moved to the new Kanazawa central wholesale market, and Omicho became a retail market. A redevelopment brought the Omicho Ichiba-kan building in 2009. Locals call it \"Omicho\".","url":"https://shotengaido.jp/en/shotengai/omicho-market","image":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1791397015754-0cu118uyaunf.jpg","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"Ishikawa","addressLocality":"Kanazawa"},"geo":{"@type":"GeoCoordinates","latitude":36.57127,"longitude":136.656493},"hasMap":"https://map.shotengaido.jp/?street=omicho-market","isAccessibleForFree":true,"publicAccess":true,"sameAs":"https://ohmicho-ichiba.com/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Ishikawa","item":"https://shotengaido.jp/en/shotengai/ishikawa"},{"@type":"ListItem","position":4,"name":"Omicho Market","item":"https://shotengaido.jp/en/shotengai/omicho-market"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><link rel="preload" as="image" href="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1791397015754-0cu118uyaunf.jpg"/><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai/ishikawa" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Ishikawa</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Omicho Market</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Kanazawa, Ishikawa</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Omicho Market</h1><p lang="ja" class="mt-3 text-base font-bold text-slate-500 md:text-lg">近江町市場</p><p class="mt-2 text-[14px] text-slate-500">Also known as<!-- -->: <!-- -->おみちょ</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">&quot;Kanazawa&#x27;s kitchen&quot; for some 300 years: about 170 shops of fish, vegetables, fruit, sweets and more along narrow lanes.</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=omicho-market" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>See it on the map</a><a href="https://ohmicho-ichiba.com/" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">open_in_new</span>Official website</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><img src="https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/thumbs/1791397015754-0cu118uyaunf.jpg" alt="Omicho Market" decoding="async" class="absolute inset-0 size-full object-cover"/></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">At a glance</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Where</dt><dd class="text-[15px] leading-relaxed text-charcoal">Kanazawa, Ishikawa</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Length</dt><dd class="text-[15px] leading-relaxed text-charcoal">About 469 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Roof</dt><dd class="text-[15px] leading-relaxed text-charcoal">Covered arcade</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Association</dt><dd class="text-[15px] leading-relaxed text-charcoal">Omicho Market Shopping Street Promotion Association</dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">History</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">The market dates its beginning to 1721, when markets scattered along the Sai and Asano rivers were gathered at Omicho, and it has been &quot;Kanazawa&#x27;s kitchen&quot; for some 300 years since. In 1966 the wholesalers moved to the new Kanazawa central wholesale market, and Omicho became a retail market. A redevelopment brought the Omicho Ichiba-kan building in 2009. Locals call it &quot;Omicho&quot;.</p></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Before you go</h2><div class="mt-4 space-y-4"><p class="max-w-[65ch] text-[15px] leading-[1.95] text-slate-700"><span class="font-bold text-charcoal">Tip<!-- -->: </span>Popular items can sell out before noon, so mornings are best.</p></div></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Shops on the street</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No shops have been added for this street yet.</p></section></div><aside class="space-y-8 lg:col-span-5"><div class="rounded-[0.875rem] border shadow-warm bg-white border-beige  p-6"><h2 class="text-xl text-charcoal font-serif font-bold">Events</h2><ul class="mt-2 divide-y divide-beige"><li class="py-3.5"><h3 lang="en" class="text-[15px] font-black leading-snug text-charcoal">Omicho Market Lantern Festival</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">Every year</p><p class="mt-1.5"><a href="https://ohmicho-ichiba.com/ohmicho/10716/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">Announcement<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li><li class="py-3.5"><h3 lang="en" class="text-[15px] font-black leading-snug text-charcoal">Children&#x27;s &quot;My Favourite Food&quot; painting show</h3><p class="mt-0.5 text-[12px] font-bold text-mizu">Every year</p><p class="mt-1.5"><a href="https://ohmicho-ichiba.com/kaiga/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[13px] font-bold text-primary underline decoration-primary/30 underline-offset-4 hover:decoration-current">Announcement<span aria-hidden="true" class="material-symbols-outlined text-[15px]">open_in_new</span></a></p></li></ul></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-serif font-bold">Something wrong or missing?</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">The map is made by the people who walk these streets. Tell us what has changed, and it will be put right.</p><div class="mt-5"><a href="/en/contact?topic=fix&amp;about=Omicho%20Market" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>Send a correction</a></div><p class="mt-4 text-[12px] text-slate-400">Last updated 18 November 2026</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/omicho-market","data":{"kind":"street","street":{"id":"7daaefec-8aee-421f-8533-14108a388d4a","slug":"omicho-market","nameJp":"近江町市場","nameEn":"Omicho Market","otherNames":["おみちょ"],"prefecture":"Ishikawa","city":"金沢市","ward":null,"taglineJp":"藩政時代から約300年続く「金沢市民の台所」。狭い小路に鮮魚や野菜、果物、菓子など約170店が並ぶ。","taglineEn":"\"Kanazawa's kitchen\" for some 300 years: about 170 shops of fish, vegetables, fruit, sweets and more along narrow lanes.","roofed":true,"lengthM":469,"designType":"A1","line":{"parts":[[[136.65693441943029,36.57184613697177],[136.65661049338456,36.57164468483869],[136.65635559703117,36.5714429699034],[136.65625115317374,36.57131115470956],[136.65620079140785,36.571188105727416],[136.65616963310578,36.57102198906084],[136.65613381871685,36.57071659081447]],[[136.65752406912128,36.57103576869041],[136.65725613253096,36.5710628785952],[136.6568299656713,36.57111201527344],[136.65644177407597,36.57115437445344],[136.65619983409943,36.571188852969556],[136.65539475243122,36.571325334566865]],[[136.6563527738657,36.57069490363361],[136.65637620570902,36.57086292698692],[136.65644315382985,36.57115595884032],[136.65649336492356,36.571270214078126],[136.6565636604513,36.571369683206356],[136.6567695259265,36.57152560752827],[136.65660717673114,36.571642550562984]]],"points":[[136.65693441943029,36.57184613697177],[136.65661049338456,36.57164468483869],[136.65635559703117,36.5714429699034],[136.65625115317374,36.57131115470956],[136.65620079140785,36.571188105727416],[136.65616963310578,36.57102198906084],[136.65613381871685,36.57071659081447],[136.65752406912128,36.57103576869041],[136.65725613253096,36.5710628785952],[136.6568299656713,36.57111201527344],[136.65644177407597,36.57115437445344],[136.65619983409943,36.571188852969556],[136.65539475243122,36.571325334566865],[136.6563527738657,36.57069490363361],[136.65637620570902,36.57086292698692],[136.65644315382985,36.57115595884032],[136.65649336492356,36.571270214078126],[136.6565636604513,36.571369683206356],[136.6567695259265,36.57152560752827],[136.65660717673114,36.571642550562984]]},"shops":0,"historyJp":"享保6年（1721年）、犀川や浅野川の川辺などに散らばっていた市場が近江町に集められたのが始まりとされ、組合もこの年を市場の始まりとしている。以来約300年、金沢市民の台所として栄えてきた。昭和41年（1966年）に卸売の店が金沢市中央卸売市場へ移り、小売中心の市場になった。2009年には再開発で「近江町いちば館」が完成。「おみちょ」の愛称で親しまれている。","historyEn":"The market dates its beginning to 1721, when markets scattered along the Sai and Asano rivers were gathered at Omicho, and it has been \"Kanazawa's kitchen\" for some 300 years since. In 1966 the wholesalers moved to the new Kanazawa central wholesale market, and Omicho became a retail market. A redevelopment brought the Omicho Ichiba-kan building in 2009. Locals call it \"Omicho\".","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":null,"associationJp":"近江町市場商店街振興組合","associationEn":"Omicho Market Shopping Street Promotion Association","website":"https://ohmicho-ichiba.com/","instagram":null,"photo":"https://lwetdglihdqdipwbhysx.supabase.co/storage/v1/object/public/shotengai-photos/1791397015754-0cu118uyaunf.jpg","usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":"人気の品は昼前に売り切れることがあるので、午前中がおすすめです。","visitTipEn":"Popular items can sell out before noon, so mornings are best.","manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":null,"pedestrianEn":null,"stations":[],"centre":[136.656493,36.57127],"updatedAt":"2026-11-18T19:13:22.837529+00:00"},"shops":[],"events":[{"titleJp":"近江町市場大行燈まつり","titleEn":"Omicho Market Lantern Festival","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://ohmicho-ichiba.com/ohmicho/10716/"},{"titleJp":"「ぼくの・わたしの好きな食べ物」絵画コンクール展","titleEn":"Children's \"My Favourite Food\" painting show","date":null,"endDate":null,"yearly":true,"note":null,"url":"https://ohmicho-ichiba.com/kaiga/"}],"nearby":[]}}</script>
+</body>
+</html>

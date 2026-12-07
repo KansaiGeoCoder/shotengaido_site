@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(() => {
+  const href = "/assets/fonts-CPFSoM0p.css", key = 'sg-font-css';
+  try { if (localStorage.getItem(key) === href) { document.write('<link rel="stylesheet" href="' + href + '">'); return; } } catch {}
+  const link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'style'; link.href = href;
+  link.onload = () => { link.onload = null; link.rel = 'stylesheet'; try { localStorage.setItem(key, href); } catch {} };
+  document.head.appendChild(link);
+})();</script>
+
+  <script>(() => {
+  const queries = {"/":{"streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc","members":"shotengai?select=id&association_user_id=not.is.null&sketch=is.false","stats":"rpc/site_stats"},"/events":{"events":"shotengai_events?select=id,shotengai_id,title_en,title_jp,description_en,description_jp,event_date,end_date,event_time,is_recurring,recurrence_note,url&or=(is_recurring.eq.true,event_date.gte.{today},end_date.gte.{today})&order=event_date.asc.nullslast","streets":"shotengai?select=id,name_jp,name_en,city,ward,prefecture,slug,length_m,is_roofed,design_type,photos,tagline,tagline_en,geometry,created_at&sketch=is.false&order=created_at.desc"},"/features":{"stats":"rpc/site_stats"}}[location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/'];
+  if (!queries || new URLSearchParams(location.search).has('p')) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+  window["__sgMapData"] = Object.fromEntries(Object.entries(queries).map(([query, path]) =>
+    [query, fetch("https://lwetdglihdqdipwbhysx.supabase.co/rest/v1/" + path.replaceAll("{today}", today), { headers: { apikey: "sb_publishable_CdYFrykby759d6vFgMYysg_MqXLP7kJ" } })
+      .then(res => (res.ok ? res.json() : null)).catch(() => null)]));
+})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fukakusa Shotengai: shops, map and how to get there | Fushimi, Kyoto | Shotengaido</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#bc002d">
+  <meta name="description" content="Fukakusa Shotengai in Fushimi, Kyoto: its history and how to get there. A local shopping street along an old highway that runs north to south east of the Lake Biwa Canal…" />
+  <link rel="canonical" href="https://shotengaido.jp/en/shotengai/fukakusa-shotengai" />
+  <!-- Each page in its other language, and the page for anyone else. The
+       build writes each page's own (vite.config.ts); the app keeps them right
+       as the reader moves between pages (App.tsx). -->
+  <link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukakusa-shotengai" />
+  <link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukakusa-shotengai" />
+  <link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukakusa-shotengai" />
+
+  <!-- Open Graph (Facebook, LINE, WhatsApp, Discord, etc.) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://shotengaido.jp/en/shotengai/fukakusa-shotengai" />
+  <meta property="og:title"       content="Fukakusa Shotengai: shops, map and how to get there | Fushimi, Kyoto | Shotengaido" />
+  <meta property="og:description" content="Fukakusa Shotengai in Fushimi, Kyoto: its history and how to get there. A local shopping street along an old highway that runs north to south east of the Lake Biwa Canal…" />
+  <meta property="og:image"       content="https://shotengaido.jp/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Fukakusa Shotengai: shops, map and how to get there | Fushimi, Kyoto | Shotengaido" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name"   content="Shotengaido" />
+
+  <!-- Who and what the site is, for search engines (the home page only: the
+       build leaves it out of the others). -->
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://shotengaido.jp/en/shotengai/fukakusa-shotengai" />
+  <meta name="twitter:title"       content="Fukakusa Shotengai: shops, map and how to get there | Fushimi, Kyoto | Shotengaido" />
+  <meta name="twitter:description" content="Fukakusa Shotengai in Fushimi, Kyoto: its history and how to get there. A local shopping street along an old highway that runs north to south east of the Lake Biwa Canal…" />
+  <meta name="twitter:image"       content="https://shotengaido.jp/og-image.png" />
+
+  <script>
+    // Completes the GitHub Pages SPA redirect: public/404.html encodes the
+    // requested path into ?p=, and this restores it before the app boots.
+    (function () {
+      var p = new URLSearchParams(window.location.search).get('p');
+      if (p) window.history.replaceState(null, '', p + window.location.hash);
+      // Which placeholder to draw below until the site's code runs: the home page's or a page's
+      // (/en/ is the home page too). A page the build wrote out in full has no placeholder.
+      document.documentElement.setAttribute('data-shell', window.location.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') ? 'page' : 'home');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-erx8yyBB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-B-V-RO5S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-DinIPh5k.css">
+  <noscript>    <link rel="stylesheet" href="/assets/fonts-CPFSoM0p.css">
+</noscript>
+<script type="application/ld+json" id="page-ld">[{"@context":"https://schema.org","@type":"TouristAttraction","@id":"https://shotengaido.jp/en/shotengai/fukakusa-shotengai#street","name":"Fukakusa Shotengai","alternateName":["深草商店街"],"description":"Shops are said to have gathered here before the war to supply goods for a nearby military base, and they grew into today's shopping street.","url":"https://shotengaido.jp/en/shotengai/fukakusa-shotengai","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"Kyoto","addressLocality":"Fushimi, Kyoto"},"geo":{"@type":"GeoCoordinates","latitude":34.955979,"longitude":135.771232},"hasMap":"https://map.shotengaido.jp/?street=fukakusa-shotengai","isAccessibleForFree":true,"publicAccess":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shotengaido","item":"https://shotengaido.jp/en/"},{"@type":"ListItem","position":2,"name":"Shotengai","item":"https://shotengaido.jp/en/shotengai"},{"@type":"ListItem","position":3,"name":"Kyoto","item":"https://shotengaido.jp/en/shotengai/kyoto"},{"@type":"ListItem","position":4,"name":"Fukakusa Shotengai","item":"https://shotengaido.jp/en/shotengai/fukakusa-shotengai"}]}]</script>
+</head>
+<body class="font-sans overflow-x-hidden bg-cream">
+  <div id="root">
+    <!-- The page before the site's code has run: the header, and placeholders
+         in the shape of the page (components/Skeleton.tsx draws the same once
+         it runs). React replaces all of this as it starts. -->
+    <div class="min-h-screen bg-warm-mesh">
+      <header aria-hidden="true" class="sticky top-0 z-50 border-b border-beige bg-cream-light/95">
+        <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-6">
+          <span class="flex shrink-0 items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64">
+              <rect width="64" height="64" rx="8" fill="#bc002d" />
+              <path d="M6 15 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 a7 7 0 0 1 14 0 v-3 H6 z" fill="#ffffff" opacity="0.85" />
+              <text x="32" y="51" text-anchor="middle" font-family="'Noto Sans JP Variable', 'Noto Sans JP', sans-serif" font-weight="900" font-size="42" fill="#ffffff">ド</text>
+            </svg>
+            <span class="whitespace-nowrap font-sans text-2xl font-black tracking-tight text-charcoal">商店街ド</span>
+          </span>
+          <span class="flex items-center gap-2 lg:gap-5">
+            <span class="hidden items-center gap-5 lg:flex">
+              <span class="block h-3 w-10 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-14 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-20 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+              <span class="block h-3 w-16 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            </span>
+            <span class="block h-[30px] w-[74px] rounded-lg border border-beige bg-cream"></span>
+            <span class="hidden h-10 w-24 rounded-lg bg-beige/70 animate-pulse motion-reduce:animate-none sm:block"></span>
+            <span class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden">
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+              <span class="block h-[2px] w-5 rounded-full bg-charcoal"></span>
+            </span>
+          </span>
+        </div>
+      </header>
+
+      <!-- The home page: the title beside the map, as it will stand. -->
+      <section aria-hidden="true" class="shell-home relative border-b border-beige bg-cream lg:flex lg:h-[calc(100svh-4.5rem)] lg:max-h-[880px] lg:min-h-[640px]">
+        <div class="relative z-10 flex flex-col px-6 pb-7 pt-9 lg:w-[calc(max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))_+_29rem)] lg:shrink-0 lg:py-10 lg:pl-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:pr-10">
+          <span class="block h-3 w-44 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-6 block h-10 w-[85%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-3 block h-10 w-[65%] rounded bg-beige/70 animate-pulse motion-reduce:animate-none sm:h-12"></span>
+          <span class="mt-7 block h-3.5 w-full rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-11/12 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-3 block h-3.5 w-3/4 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          <span class="mt-7 hidden items-center gap-6 lg:flex">
+            <span class="block h-14 w-48 rounded-xl bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="block h-3.5 w-32 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+          </span>
+          <span class="mt-9 hidden border-t-2 border-beige-deep pt-4 lg:block">
+            <span class="block h-3 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-48 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-40 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+            <span class="mt-4 flex items-center gap-3"><span class="block size-6 shrink-0 rounded-full bg-beige/70 animate-pulse motion-reduce:animate-none"></span><span class="block h-3.5 w-52 rounded bg-beige/70 animate-pulse motion-reduce:animate-none"></span></span>
+          </span>
+        </div>
+        <div class="relative h-[66svh] min-h-[440px] border-t border-beige lg:h-auto lg:min-h-0 lg:flex-1 lg:border-l lg:border-t-0">
+          <div class="absolute inset-0 overflow-hidden bg-[#efe8da]">
+            <svg class="absolute inset-0 h-full w-full">
+              <defs>
+                <pattern id="shell-blocks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a2b27" stroke-opacity="0.045" /></pattern>
+                <pattern id="shell-avenues" width="192" height="192" patternUnits="userSpaceOnUse"><path d="M192 0H0V192" fill="none" stroke="#bc002d" stroke-opacity="0.06" stroke-width="1.2" /></pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#shell-blocks)" />
+              <rect width="100%" height="100%" fill="url(#shell-avenues)" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Any other page: its heading, its first lines, a row of cards. -->
+      <div class="shell-page"><article class="bg-cream"><header class="mx-auto max-w-7xl px-6 pb-10 pt-8 md:pt-10"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] font-bold text-slate-500"><li class="flex items-center gap-1.5"><a href="/en/" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengaido</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Shotengai</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><a href="/en/shotengai/kyoto" class="text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">Kyoto</a></li><li class="flex items-center gap-1.5"><span aria-hidden="true" class="material-symbols-outlined text-[15px] text-slate-400">chevron_right</span><span aria-current="page" class="text-slate-600">Fukakusa Shotengai</span></li></ol></nav><div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-center"><div class="lg:col-span-7"><p class="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.2em] text-primary "><span aria-hidden="true" class="h-px w-7 bg-primary"></span>Fushimi, Kyoto</p><h1 class="mt-4 text-4xl leading-[1.2] tracking-tight text-charcoal md:text-6xl font-serif font-bold">Fukakusa Shotengai</h1><p lang="ja" class="mt-3 text-base font-bold text-slate-500 md:text-lg">深草商店街</p><p class="mt-5 max-w-2xl text-[15px] leading-[1.95] text-slate-600 md:text-lg">A local shopping street along an old highway that runs north to south east of the Lake Biwa Canal, where new shops sit among old-style storefronts.</p><div class="mt-7 flex flex-col gap-3 sm:flex-row"><a href="https://map.shotengaido.jp/?street=fukakusa-shotengai" class="inline-flex items-center justify-center font-bold transition bg-primary text-white shadow-boxed hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none px-8 py-4 text-base rounded-xl gap-2.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">map</span>See it on the map</a></div></div><div class="lg:col-span-5"><div class="map-paper relative grid aspect-[4/3] place-items-center overflow-hidden rounded-[0.875rem] border border-beige bg-cream-light shadow-warm"><svg width="280" height="210" viewBox="0 0 280 210" class="" aria-hidden="true"><path d="M140.8 196.0 L140.7 182.2 L140.7 160.4 L140.4 147.8 L140.4 134.0 L140.4 115.0 L140.4 106.5 L140.0 102.9 L139.2 14.0" fill="none" stroke="#4E79A7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div></header><div aria-hidden="true" class="arcade-edge  w-full text-beige" style="--arcade-scale:28px"></div><div class="bg-cream-light pb-16 pt-10 md:pb-20 md:pt-12"><div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12"><div class="space-y-12 lg:col-span-7"><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">At a glance</h2><dl class="mt-4 border-t border-beige"><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Where</dt><dd class="text-[15px] leading-relaxed text-charcoal">Fushimi, Kyoto</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Length</dt><dd class="text-[15px] leading-relaxed text-charcoal">About 547 m</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Roof</dt><dd class="text-[15px] leading-relaxed text-charcoal">Open street</dd></div><div class="grid gap-1 border-b border-beige py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-4"><dt class="text-[13px] font-bold text-slate-500">Association</dt><dd class="text-[15px] leading-relaxed text-charcoal">深草商店街振興組合</dd></div></dl></section><section><h2 class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">History</h2><p class="mt-4 max-w-[65ch] text-[15px] leading-[1.95] text-slate-700">Shops are said to have gathered here before the war to supply goods for a nearby military base, and they grew into today&#x27;s shopping street.</p></section><section><h2 id="shops" class="scroll-mt-24 text-2xl leading-tight tracking-tight text-charcoal md:text-3xl font-serif font-bold">Shops on the street</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No shops have been added for this street yet.</p></section></div><aside class="space-y-8 lg:col-span-5"><div><h2 class="text-xl text-charcoal font-serif font-bold">Nearby shotengai</h2><ul class="mt-4 grid gap-3"><li><a href="/en/shotengai/otesuji-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M44.0 26.0 L41.5 26.0 L35.4 25.9 L26.2 25.9 L16.1 26.0 L13.5 26.0 L8.0 26.1" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44.0 26.0 L41.5 26.0 L35.4 25.9 L26.2 25.9 L16.1 26.0 L13.5 26.0 L8.0 26.1" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Otesuji Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">大手筋商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A shopping street under a solar-panelled arcade on Otesuji, the road that once led to the main gate of Fushimi Castle.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Fushimi, Kyoto</span><span>Covered arcade</span></span></span></a></li><li><a href="/en/shotengai/nayamachi-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M26.2 8.0 L25.8 44.0" fill="none" stroke="#EDAD08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M26.2 8.0 L25.8 44.0" fill="none" stroke="#f5f0e6" stroke-width="3" stroke-dasharray="1.2 3.2" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Nayamachi Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">納屋町商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A covered shopping street running south from the Otesuji arcade in Fushimi, nicknamed Passage Nayamachi 5-bangai.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Fushimi, Kyoto</span><span>Covered arcade</span></span></span></a></li><li><a href="/en/shotengai/ryoma-street-shotengai" class="group flex h-full gap-4 rounded-[0.875rem] border border-beige bg-white p-4 shadow-warm transition hover:-translate-y-0.5 hover:shadow-warm-lg"><span class="map-paper grid size-16 shrink-0 place-items-center rounded-lg border border-beige bg-cream"><svg width="52" height="52" viewBox="0 0 52 52" class="" aria-hidden="true"><path d="M26.2 8.0 L25.9 23.7 L25.8 40.9 L25.8 44.0" fill="none" stroke="#2E4A73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="min-w-0 flex-1"><span class="block text-[16px] font-black leading-snug text-charcoal transition-colors group-hover:text-primary">Ryoma Street Shotengai</span><span lang="ja" class="block truncate text-[12px] text-slate-500">竜馬通り商店街</span><span class="mt-1.5 line-clamp-2 block text-[13px] leading-relaxed text-slate-600">A shopping street near the Teradaya inn, a short walk from Keihan Chushojima Station, with shops selling Ryoma-themed goods, sweet shops and restaurants.</span><span class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-bold text-slate-500"><span>Fushimi, Kyoto</span><span>Open street</span></span></span></a></li></ul><p class="mt-4"><a href="/en/shotengai/kyoto" class="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/30 decoration-2 underline-offset-4 hover:text-charcoal hover:decoration-current">All of Kyoto<span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a></p></div><div class="rounded-[0.875rem] border shadow-warm bg-cream-light border-beige  p-6"><h2 class="text-xl leading-snug text-charcoal font-serif font-bold">Something wrong or missing?</h2><p class="mt-3 text-[14px] leading-relaxed text-slate-600">The map is made by the people who walk these streets. Tell us what has changed, and it will be put right.</p><div class="mt-5"><a href="/en/contact?topic=fix&amp;about=Fukakusa%20Shotengai" class="inline-flex items-center justify-center font-bold transition bg-cream-light text-charcoal border border-beige shadow-warm hover:border-primary/50 hover:-translate-y-0.5 active:translate-y-px active:shadow-none px-4 py-2.5 text-[13px] rounded-lg gap-1.5 "><span aria-hidden="true" class="material-symbols-outlined text-lg">edit</span>Send a correction</a></div><p class="mt-4 text-[12px] text-slate-400">Last updated 10 November 2026</p></div></aside></div></div><div aria-hidden="true" class="arcade-edge arcade-edge-bottom w-full text-beige" style="--arcade-scale:28px"></div></article></div>
+    </div>
+  </div>
+<script type="application/json" id="page-data">{"path":"/shotengai/fukakusa-shotengai","data":{"kind":"street","street":{"id":"edcb7e8d-d57f-4344-93a3-e66f47fcbd5c","slug":"fukakusa-shotengai","nameJp":"深草商店街","nameEn":"Fukakusa Shotengai","otherNames":[],"prefecture":"Kyoto","city":"京都市","ward":"伏見区","taglineJp":"琵琶湖疏水の東を南北に走る旧街道沿いの商店街。昔ながらの店構えの中に新しい店も並ぶ、地元色の濃い通り。","taglineEn":"A local shopping street along an old highway that runs north to south east of the Lake Biwa Canal, where new shops sit among old-style storefronts.","roofed":false,"lengthM":547,"designType":"B2","line":{"parts":[[[135.7712441648365,34.9543033518794],[135.771240134847,34.95467549100367],[135.77124062510734,34.95526545014249],[135.7712325651264,34.95560565624302],[135.77123209951344,34.95597883274614],[135.77123209951344,34.95649299034339],[135.77123215297712,34.95672257047073],[135.77121871967626,34.95681835509478],[135.7711925387967,34.95922062801387]]],"points":[[135.7712441648365,34.9543033518794],[135.771240134847,34.95467549100367],[135.77124062510734,34.95526545014249],[135.7712325651264,34.95560565624302],[135.77123209951344,34.95597883274614],[135.77123209951344,34.95649299034339],[135.77123215297712,34.95672257047073],[135.77121871967626,34.95681835509478],[135.7711925387967,34.95922062801387]]},"shops":0,"historyJp":"戦前、近くにあった軍事基地に関わる品を揃えるための商店が集まり、今の商店街につながったと伝わる。","historyEn":"Shops are said to have gathered here before the war to supply goods for a nearby military base, and they grew into today's shopping street.","accessJp":null,"accessEn":null,"addressJp":null,"addressEn":null,"foundingYear":null,"associationJp":"深草商店街振興組合","associationEn":null,"website":null,"instagram":null,"photo":null,"usualOpen":null,"usualClose":null,"closingDays":[],"visitTipJp":null,"visitTipEn":null,"manners":[],"mannersNoteJp":null,"mannersNoteEn":null,"pedestrianJp":null,"pedestrianEn":null,"stations":[],"centre":[135.771232,34.955979],"updatedAt":"2026-11-10T18:56:53.338019+00:00"},"shops":[],"events":[],"nearby":[{"id":"6546ca67-ee00-493f-b3b0-e5e8632c2c78","slug":"otesuji-shotengai","nameJp":"大手筋商店街","nameEn":"Otesuji Shotengai","otherNames":[],"prefecture":"Kyoto","city":"京都市","ward":"伏見区","taglineJp":"伏見城の大手門へ通じた大手筋に延びる、ソーラーアーケードの商店街。","taglineEn":"A shopping street under a solar-panelled arcade on Otesuji, the road that once led to the main gate of Fushimi Castle.","roofed":true,"lengthM":399,"designType":"A1","line":{"parts":[[[135.7643277639828,34.93298126325688],[135.76402127671014,34.93298126325688],[135.76328356897085,34.93299002831898],[135.76216097023672,34.93299587169355],[135.76093890651822,34.93298242547979],[135.760625385249,34.93298242547979],[135.75995273981027,34.932971521081754]]],"points":[[135.7643277639828,34.93298126325688],[135.76402127671014,34.93298126325688],[135.76328356897085,34.93299002831898],[135.76216097023672,34.93299587169355],[135.76093890651822,34.93298242547979],[135.760625385249,34.93298242547979],[135.75995273981027,34.932971521081754]]},"shops":0},{"id":"63402995-1941-44d4-99df-0a870e35eb40","slug":"nayamachi-shotengai","nameJp":"納屋町商店街","nameEn":"Nayamachi Shotengai","otherNames":["パッサージュ納屋町5番街"],"prefecture":"Kyoto","city":"京都市","ward":"伏見区","taglineJp":"伏見の大手筋商店街から南へ延びるアーケード商店街。「パッサージュ納屋町5番街」の愛称を持つ。","taglineEn":"A covered shopping street running south from the Otesuji arcade in Fushimi, nicknamed Passage Nayamachi 5-bangai.","roofed":true,"lengthM":177,"designType":"A1","line":{"parts":[[[135.75995273981027,34.932971521081754],[135.75993483675666,34.931381172968]]],"points":[[135.75995273981027,34.932971521081754],[135.75993483675666,34.931381172968]]},"shops":0},{"id":"dc5cfbd2-1917-4dab-ad88-17b6645e960a","slug":"ryoma-street-shotengai","nameJp":"竜馬通り商店街","nameEn":"Ryoma Street Shotengai","otherNames":[],"prefecture":"Kyoto","city":"京都市","ward":"伏見区","taglineJp":"寺田屋の近く、京阪中書島駅から歩いてすぐの商店街。龍馬ゆかりの品を扱う店や甘味処、飲食店が並ぶ。","taglineEn":"A shopping street near the Teradaya inn, a short walk from Keihan Chushojima Station, with shops selling Ryoma-themed goods, sweet shops and restaurants.","roofed":false,"lengthM":148,"designType":"B1","line":{"parts":[[[135.75993483675666,34.931381172968],[135.75992537055095,34.930800124536475],[135.7599211698149,34.93016643538385],[135.7599211698149,34.9300527840944]]],"points":[[135.75993483675666,34.931381172968],[135.75992537055095,34.930800124536475],[135.7599211698149,34.93016643538385],[135.7599211698149,34.9300527840944]]},"shops":0}]}}</script>
+</body>
+</html>
