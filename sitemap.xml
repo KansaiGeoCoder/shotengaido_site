@@ -184,6 +184,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/impressum"/>
   </url>
   <url>
+    <loc>https://shotengaido.jp/updates/the-ninth-week</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates/the-ninth-week"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates/the-ninth-week"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates/the-ninth-week"/>
+  </url>
+  <url>
+    <loc>https://shotengaido.jp/en/updates/the-ninth-week</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates/the-ninth-week"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates/the-ninth-week"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates/the-ninth-week"/>
+  </url>
+  <url>
     <loc>https://shotengaido.jp/updates/the-eighth-week</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates/the-eighth-week"/>
