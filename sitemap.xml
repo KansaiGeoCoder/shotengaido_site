@@ -3,14 +3,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shotengaido.jp/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/"/>
@@ -73,14 +73,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/updates</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/updates</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates"/>
@@ -182,6 +182,20 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/impressum"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/impressum"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/impressum"/>
+  </url>
+  <url>
+    <loc>https://shotengaido.jp/updates/what-a-year</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates/what-a-year"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates/what-a-year"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates/what-a-year"/>
+  </url>
+  <url>
+    <loc>https://shotengaido.jp/en/updates/what-a-year</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/updates/what-a-year"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/updates/what-a-year"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/updates/what-a-year"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/updates/the-tenth-week</loc>
@@ -465,14 +479,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/komatsubara-ichibangai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/komatsubara-ichibangai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/komatsubara-ichibangai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/komatsubara-ichibangai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/komatsubara-ichibangai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/komatsubara-ichibangai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/komatsubara-ichibangai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/komatsubara-ichibangai"/>
@@ -507,14 +521,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/sankita-street</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/sankita-street"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/sankita-street"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/sankita-street"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/sankita-street</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/sankita-street"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/sankita-street"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/sankita-street"/>
@@ -549,14 +563,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/sunroad-kunika</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/sunroad-kunika"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/sunroad-kunika"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/sunroad-kunika"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/sunroad-kunika</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/sunroad-kunika"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/sunroad-kunika"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/sunroad-kunika"/>
@@ -591,14 +605,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/suzuran-avenue</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/suzuran-avenue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/suzuran-avenue"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/suzuran-avenue"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/suzuran-avenue</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/suzuran-avenue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/suzuran-avenue"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/suzuran-avenue"/>
@@ -801,14 +815,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/ichibancho-yonchome-shotengai</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/ichibancho-yonchome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/ichibancho-yonchome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/ichibancho-yonchome-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/ichibancho-yonchome-shotengai</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/ichibancho-yonchome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/ichibancho-yonchome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/ichibancho-yonchome-shotengai"/>
@@ -1095,28 +1109,28 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/nakazaki-shotenkai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nakazaki-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nakazaki-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nakazaki-shotenkai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/nakazaki-shotenkai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nakazaki-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nakazaki-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nakazaki-shotenkai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/nakano-sun-mall</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nakano-sun-mall"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nakano-sun-mall"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nakano-sun-mall"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/nakano-sun-mall</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nakano-sun-mall"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nakano-sun-mall"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nakano-sun-mall"/>
@@ -1249,14 +1263,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/kurashiki-ebisu-dori-shotengai</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kurashiki-ebisu-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kurashiki-ebisu-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kurashiki-ebisu-dori-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/kurashiki-ebisu-dori-shotengai</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kurashiki-ebisu-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kurashiki-ebisu-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kurashiki-ebisu-dori-shotengai"/>
@@ -1361,14 +1375,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/higashi-maizuru-yashima-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashi-maizuru-yashima-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashi-maizuru-yashima-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashi-maizuru-yashima-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/higashi-maizuru-yashima-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashi-maizuru-yashima-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashi-maizuru-yashima-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashi-maizuru-yashima-shotengai"/>
@@ -1389,14 +1403,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/fukuchiyama-naiki-shinmachi-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/fukuchiyama-naiki-shinmachi-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukuchiyama-naiki-shinmachi-shotengai"/>
@@ -1431,14 +1445,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/kitahara-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kitahara-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kitahara-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kitahara-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/kitahara-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kitahara-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kitahara-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kitahara-shotengai"/>
@@ -1613,14 +1627,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/furukawacho-shotengai</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/furukawacho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/furukawacho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/furukawacho-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/furukawacho-shotengai</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/furukawacho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/furukawacho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/furukawacho-shotengai"/>
@@ -1767,14 +1781,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/tenjinbashi-1-chome-shotengai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/tenjinbashi-1-chome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/tenjinbashi-1-chome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/tenjinbashi-1-chome-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/tenjinbashi-1-chome-shotengai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/tenjinbashi-1-chome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/tenjinbashi-1-chome-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/tenjinbashi-1-chome-shotengai"/>
@@ -1865,28 +1879,28 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/houkancho-shotengai</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/houkancho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/houkancho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/houkancho-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/houkancho-shotengai</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/houkancho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/houkancho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/houkancho-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/teramachi-kyogoku-shotengai</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/teramachi-kyogoku-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/teramachi-kyogoku-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/teramachi-kyogoku-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/teramachi-kyogoku-shotengai</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/teramachi-kyogoku-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/teramachi-kyogoku-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/teramachi-kyogoku-shotengai"/>
@@ -1907,14 +1921,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/miyako-dori-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/miyako-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/miyako-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/miyako-dori-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/miyako-dori-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/miyako-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/miyako-dori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/miyako-dori-shotengai"/>
@@ -2019,14 +2033,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/midosuji-shinsaibashi</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/midosuji-shinsaibashi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/midosuji-shinsaibashi"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/midosuji-shinsaibashi"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/midosuji-shinsaibashi</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/midosuji-shinsaibashi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/midosuji-shinsaibashi"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/midosuji-shinsaibashi"/>
@@ -2131,14 +2145,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/fukuchiyama-shinmachi-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukuchiyama-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukuchiyama-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukuchiyama-shinmachi-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/fukuchiyama-shinmachi-shotengai</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukuchiyama-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukuchiyama-shinmachi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukuchiyama-shinmachi-shotengai"/>
@@ -2285,28 +2299,28 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/higashimuki-shotengai</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashimuki-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashimuki-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashimuki-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/higashimuki-shotengai</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashimuki-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashimuki-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashimuki-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/higashidori-shotengai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashidori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashidori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashidori-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/higashidori-shotengai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/higashidori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/higashidori-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/higashidori-shotengai"/>
@@ -2355,14 +2369,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/kawaramachi-takoyakushi-shotengai</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kawaramachi-takoyakushi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kawaramachi-takoyakushi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kawaramachi-takoyakushi-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/kawaramachi-takoyakushi-shotengai</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kawaramachi-takoyakushi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kawaramachi-takoyakushi-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kawaramachi-takoyakushi-shotengai"/>
@@ -2509,14 +2523,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/fukakusa-shotengai</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukakusa-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukakusa-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukakusa-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/fukakusa-shotengai</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/fukakusa-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/fukakusa-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/fukakusa-shotengai"/>
@@ -2817,14 +2831,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/saidaijicho-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/saidaijicho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/saidaijicho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/saidaijicho-shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/saidaijicho-shotengai</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/saidaijicho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/saidaijicho-shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/saidaijicho-shotengai"/>
@@ -3139,14 +3153,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/koenji-look-shopping-street</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/koenji-look-shopping-street"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/koenji-look-shopping-street"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/koenji-look-shopping-street"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/koenji-look-shopping-street</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/koenji-look-shopping-street"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/koenji-look-shopping-street"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/koenji-look-shopping-street"/>
@@ -3167,14 +3181,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/kurosaki-nishi-shotenkai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kurosaki-nishi-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kurosaki-nishi-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kurosaki-nishi-shotenkai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/kurosaki-nishi-shotenkai</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kurosaki-nishi-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kurosaki-nishi-shotenkai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kurosaki-nishi-shotenkai"/>
@@ -3209,14 +3223,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai"/>
@@ -3237,42 +3251,42 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/hyogo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/hyogo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/hyogo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/hyogo"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/hyogo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/hyogo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/hyogo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/hyogo"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/miyagi</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/miyagi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/miyagi"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/miyagi"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/miyagi</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/miyagi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/miyagi"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/miyagi"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/tokyo</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/tokyo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/tokyo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/tokyo"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/tokyo</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/tokyo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/tokyo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/tokyo"/>
@@ -3293,28 +3307,28 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/osaka</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/osaka"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/osaka"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/osaka"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/osaka</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/osaka"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/osaka"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/osaka"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/hokkaido</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/hokkaido"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/hokkaido"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/hokkaido"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/hokkaido</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/hokkaido"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/hokkaido"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/hokkaido"/>
@@ -3335,14 +3349,14 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/okayama</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/okayama"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/okayama"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/okayama"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/okayama</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/okayama"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/okayama"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/okayama"/>
@@ -3363,28 +3377,28 @@
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/nara</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nara"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nara"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nara"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/nara</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/nara"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/nara"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/nara"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/shotengai/kyoto</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kyoto"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kyoto"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kyoto"/>
   </url>
   <url>
     <loc>https://shotengaido.jp/en/shotengai/kyoto</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shotengaido.jp/shotengai/kyoto"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shotengaido.jp/en/shotengai/kyoto"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shotengaido.jp/shotengai/kyoto"/>
